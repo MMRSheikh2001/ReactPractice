@@ -13,7 +13,7 @@ export default function Counter() {
     const decrement = () => {
         if (count == 0) {
             alert("Cant Decrement");
-            return new Error("Can't Decrement under 0");
+            return;
         }
         setCount((prev) => {
             return prev - 1;

@@ -1,16 +1,16 @@
 
-export default function List(){
+export default function List() {
 
-    const name=["Mahbub","Sabbir","Emon"];
+    const names = ["Mahbub", "Sabbir", "Emon"];
 
     return (
         <ul>
-            {name.map((name)=>{
-               return (
-                <li>
-                    {name}
-                </li>
-               );
+            {names.map((name) => {
+                return (
+                    <li key={name}>
+                        {name}
+                    </li>
+                );
             })}
         </ul>
     );
